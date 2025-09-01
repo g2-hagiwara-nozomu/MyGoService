@@ -1,0 +1,82 @@
+/* 全体的なスタイル */
+body {
+    font-family: sans-serif;
+    /* 読みやすいフォントを指定 */
+    line-height: 1.6;
+    /* 行の高さを調整 */
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    /* 背景色を薄いグレーに */
+    color: #333;
+    /* 文字色を濃いグレーに */
+}
+
+/* ヘッダーのスタイル */
+header {
+    background-color: #333;
+    /* 背景色を濃いグレーに */
+    color: #fff;
+    /* 文字色を白に */
+    padding: 1rem 0;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+}
+
+/* ナビゲーションメニューのスタイル */
+nav ul {
+    padding: 0;
+    list-style: none;
+    /* リストの黒点を消す */
+}
+
+nav ul li {
+    display: inline;
+    /* 横並びにする */
+    margin: 0 15px;
+}
+
+nav a {
+    color: #fff;
+    /* リンクの文字色を白に */
+    text-decoration: none;
+    /* リンクの下線を消す */
+}
+
+nav a:hover {
+    text-decoration: underline;
+    /* マウスを乗せたら下線を引く */
+}
+
+
+/* メインコンテンツのスタイル */
+main {
+    padding: 20px;
+    max-width: 800px;
+    /* 横幅の最大値を設定 */
+    margin: 20px auto;
+    /* 中央寄せ */
+    background-color: #fff;
+    /* 背景を白に */
+    border-radius: 8px;
+    /* 角を少し丸くする */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    /* 影をつけて立体感を出す */
+}
+
+section {
+    margin-bottom: 20px;
+}
+
+
+/* フッターのスタイル */
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+    background-color: #333;
+    color: #fff;
+}

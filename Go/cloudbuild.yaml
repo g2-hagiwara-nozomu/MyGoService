@@ -1,0 +1,23 @@
+steps:
+# 1. コンテナイメージをビルドする
+- name: 'gcr.io/cloud-builders/docker'
+  args: ['build', '-t', 'gcr.io/$PROJECT_ID/my-go-app', '.']
+
+# 2. ビルドしたイメージをArtifact Registryにプッシュする
+- name: 'gcr.io/cloud-builders/docker'
+  args: ['push', 'gcr.io/$PROJECT_ID/my-go-app']
+
+# 3. Cloud Runにデプロイする
+- name: 'gcr.io/google.com/cloudsdktool/cloud-sdk'
+  entrypoint: gcloud
+  args:
+  - 'run'
+  - 'deploy'
+  - 'my-go-service' # 任意のCloud Runサービス名
+  - '--image'
+  - 'gcr.io/$PROJECT_ID/my-go-app'
+  - '--region'
+  - 'asia-northeast1'  # デプロイしたいリージョン（例: 東京）
+  - '--platform'
+  - 'managed'
+  - '--allow-unauthenticated' # 誰でもアクセスできるようにする
